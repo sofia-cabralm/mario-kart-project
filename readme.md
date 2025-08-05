@@ -1,4 +1,4 @@
-<h1>Desafio de projeto do Felipão: Mario Kart.JS</h1>
+<h1>Desafio de projeto: Mario Kart.JS (Parte do Bootcamp da Dio Mobile Developer.)</h1>
 
   <table>
         <tr>
